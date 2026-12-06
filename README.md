@@ -12,7 +12,7 @@ One zero-import main.py that writes a single sentence naming the vibe its own co
 python3 main.py
 ```
 
-No network, no dependencies, no imports — the program writes one line to /output/entry.txt, byte-identical on every run.
+No network, no dependencies — one stdlib import, only to set the output file readable by everyone. The program writes one line to /output/entry.txt, byte-identical on every run.
 
 ---
 
