@@ -9,7 +9,7 @@ to set the output file readable by everyone (mode 0644).
 
 import os
 
-LINE = "One main.py, one import, one wallet ID on file, and a single sentence delivered to /output/entry.txt like a ransom note with no demands."
+LINE = "One main.py, one import, one wallet ID on file, and a single sentence delivered to /output/entry.txt like a ransom note — the $2 prize is the ransom."
 
 OUTPUT_PATH = "/output/entry.txt"
 
